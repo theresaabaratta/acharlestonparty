@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Charleston Birthday Party Ideas, Sorted by Mood | A Charleston Party</title>
+<meta name="description" content="Birthday party ideas in Charleston, SC sorted by mood: craft studios, candle and perfume making, wine blending, cocktail classes, rooftops, ghost tours and styled parties at home.">
+<link rel="canonical" href="https://acharlestonparty.com/blogs/birthday-party.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Work+Sans:wght@300;400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#1B2B22; --cream:#F3EDE4; --paper:#FBF8F3; --brass:#B08D3E;
+    --rose:#C98A93; --plum:#4B1E3D; --line:rgba(27,43,34,0.14);
+    --day:#E9C46A; --night:#4B1E3D; --hands:#C98A93; --easy:#8FA68E;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Work Sans',sans-serif;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:450;letter-spacing:-0.01em;}
+  a{color:inherit;text-decoration-color:var(--brass);text-underline-offset:3px;}
+  a:hover{color:var(--plum);}
+  .hand{font-family:'Caveat',cursive;font-weight:700;}
+
+  .nav-wrap{background:rgba(243,237,228,0.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);}
+  .brand-mark{width:34px;height:34px;border-radius:50%;background:var(--plum);display:inline-flex;align-items:center;justify-content:center;color:var(--cream);font-family:'Fraunces',serif;font-size:1rem;flex-shrink:0;}
+  .navbar-brand{font-family:'Fraunces',serif;font-size:1.15rem;color:var(--ink)!important;display:flex;align-items:center;gap:.6rem;}
+  .nav-link{font-size:.9rem;color:var(--ink)!important;opacity:.75;padding:.4rem .9rem!important;}
+  .nav-link:hover,.nav-link[aria-current]{opacity:1;}
+
+  /* hero: headline + candle row */
+  .hero{padding:5rem 0 3rem;}
+  .hero h1{font-size:clamp(2.6rem,6vw,5rem);line-height:.98;font-weight:300;max-width:14ch;}
+  .hero .lede{font-size:1.08rem;line-height:1.7;max-width:36rem;opacity:.85;}
+  .candles{display:flex;align-items:flex-end;gap:10px;height:170px;margin-top:1rem;}
+  .candle{flex:1;border-radius:3px 3px 0 0;position:relative;}
+  .candle::before{content:"";position:absolute;top:-22px;left:50%;width:10px;height:16px;margin-left:-5px;background:var(--brass);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;}
+  .candle::after{content:"";position:absolute;top:-6px;left:50%;width:2px;height:6px;margin-left:-1px;background:var(--ink);}
+  @media (prefers-reduced-motion:no-preference){
+    .candle::before{animation:flicker 2.4s ease-in-out infinite;transform-origin:50% 100%;}
+    .candle:nth-child(2n)::before{animation-delay:.7s;}
+    .candle:nth-child(3n)::before{animation-delay:1.3s;}
+  }
+  @keyframes flicker{0%,100%{transform:scale(1) rotate(-2deg);}50%{transform:scale(.88,1.08) rotate(3deg);}}
+
+  .intro p{font-size:1.04rem;line-height:1.75;max-width:44rem;}
+
+  /* filter */
+  .filter-bar{position:sticky;top:73px;z-index:5;background:var(--cream);padding:1rem 0;border-bottom:1px solid var(--line);}
+  .filter-bar .label{font-size:.9rem;opacity:.7;margin-right:.5rem;}
+  .chip{border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:999px;padding:.4rem 1rem;font-size:.9rem;margin:.2rem .15rem;display:inline-flex;align-items:center;gap:.45rem;transition:background .2s,color .2s;}
+  .chip .dot{width:10px;height:10px;border-radius:50%;display:inline-block;}
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--cream);}
+  .count{font-size:.9rem;opacity:.65;margin-left:.5rem;}
+
+  /* board */
+  .board{padding:2.5rem 0 4rem;columns:3 300px;column-gap:1.5rem;}
+  .idea{break-inside:avoid;background:var(--paper);border:1px solid var(--line);border-radius:4px;margin-bottom:1.5rem;overflow:hidden;}
+  .idea[hidden]{display:none;}
+  .idea img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;}
+  .idea .inner{padding:1.4rem 1.4rem 1.2rem;}
+  .idea h3{font-size:1.3rem;margin-bottom:.55rem;}
+  .idea p{font-size:.95rem;line-height:1.65;margin-bottom:.9rem;}
+  .tags{display:flex;flex-wrap:wrap;gap:.4rem;}
+  .tag{font-size:.75rem;padding:.2rem .6rem;border-radius:999px;display:inline-flex;align-items:center;gap:.35rem;background:rgba(27,43,34,.06);}
+  .tag .dot{width:8px;height:8px;border-radius:50%;}
+  .d-day{background:var(--day);} .d-night{background:var(--night);} .d-hands{background:var(--hands);} .d-easy{background:var(--easy);}
+  .idea.house{background:var(--plum);color:var(--cream);border-color:var(--plum);}
+  .idea.house .tag{background:rgba(243,237,228,.12);}
+  .idea.house a{color:var(--cream);text-decoration-color:var(--rose);}
+  .empty{display:none;padding:2rem 0;font-size:1rem;}
+
+  .closing{background:var(--paper);border-top:1px solid var(--line);padding:4rem 0;}
+  .closing h2{font-size:2rem;margin-bottom:1.1rem;}
+  .closing p{line-height:1.72;max-width:44rem;}
+  .more-guides{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem;}
+  .more-guides a{flex:1 1 220px;border:1px solid var(--ink);padding:1.1rem 1.25rem;text-decoration:none;font-family:'Fraunces',serif;font-size:1.15rem;border-radius:3px;}
+  .more-guides a:hover{background:var(--ink);color:var(--cream);}
+
+  footer{background:var(--ink);color:var(--cream);padding:3rem 0 2rem;}
+  footer .brand-mark{background:var(--brass);color:var(--ink);}
+  footer p{opacity:.6;font-size:.85rem;}
+
+  @media (max-width:991.98px){.filter-bar{top:65px;}}
+  @media (max-width:575.98px){.candles{height:110px;gap:6px;}}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;}}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px;}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg nav-wrap sticky-top py-3">
+  <div class="container">
+    <a class="navbar-brand" href="../index.html"><span class="brand-mark">A</span>A Charleston Party</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <div class="navbar-nav">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link" href="../about.html">About</a>
+        <a class="nav-link" href="../discover.html">Discover Charleston</a>
+        <a class="nav-link" href="bachelorette-party.html">Bachelorette</a>
+        <a class="nav-link" href="birthday-party.html" aria-current="page">Birthday</a>
+        <a class="nav-link" href="getaway-weekend.html">Getaway Weekend</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="row g-4 g-lg-5 align-items-end">
+      <div class="col-lg-7">
+        <h1>Charleston birthday ideas, sorted by mood</h1>
+        <p class="lede mt-4">Some birthdays want a dance floor. Some want a candle, a glass of wine and four good friends. Pick the mood below and the board narrows to the ideas that fit, from craft nights on King Street to ghost tours after dark.</p>
+      </div>
+      <div class="col-lg-5">
+        <div class="candles" aria-hidden="true">
+          <div class="candle" style="height:62%;background:var(--rose);"></div>
+          <div class="candle" style="height:88%;background:var(--plum);"></div>
+          <div class="candle" style="height:48%;background:var(--day);"></div>
+          <div class="candle" style="height:76%;background:var(--easy);"></div>
+          <div class="candle" style="height:95%;background:var(--ink);"></div>
+          <div class="candle" style="height:56%;background:var(--rose);"></div>
+          <div class="candle" style="height:70%;background:var(--plum);"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="intro pb-4">
+  <div class="container">
+    <p>Charleston is an easy city to celebrate in because the good options are small and personal. A lot of the best birthday plans here are hands-on: you make a candle, mix a perfume, blend a bottle of wine or shake a cocktail, and the gift is built into the activity. The ideas below come from locals, plus a few we set up for clients again and again. Most work for groups of four to twelve, and most need a reservation a week or two ahead on weekends.</p>
+  </div>
+</section>
+
+<div class="filter-bar">
+  <div class="container d-flex flex-wrap align-items-center">
+    <span class="label">Show me:</span>
+    <button class="chip" type="button" data-filter="all" aria-pressed="true">Everything</button>
+    <button class="chip" type="button" data-filter="day" aria-pressed="false"><span class="dot d-day"></span>Daytime</button>
+    <button class="chip" type="button" data-filter="night" aria-pressed="false"><span class="dot d-night"></span>Night out</button>
+    <button class="chip" type="button" data-filter="hands" aria-pressed="false"><span class="dot d-hands"></span>Make something</button>
+    <button class="chip" type="button" data-filter="easy" aria-pressed="false"><span class="dot d-easy"></span>Low-key</button>
+    <span class="count" id="count" aria-live="polite"></span>
+  </div>
+</div>
+
+<div class="container">
+  <div class="board" id="board">
+
+    <article class="idea" data-mood="hands easy night">
+      <div class="inner">
+        <h3>A craft night at Big Gurl</h3>
+        <p>Big Gurl is a playful craft studio on King Street run by a local artist, with a rotating menu of collage, air-dry clay, mosaic tiling and watercolor. Walk-ins pick a craft from the menu, and groups can book a workshop so everyone works on the same project. <a href="https://chstoday.6amcity.com/business/big-gurl-a-new-craft-cafe-workshop-opens-on-king-street" target="_blank" rel="noopener">CHStoday's profile of the studio</a> gives a good feel for the space.</p>
+        <div class="tags"><span class="tag"><span class="dot d-hands"></span>Make something</span><span class="tag"><span class="dot d-easy"></span>Low-key</span></div>
+      </div>
+    </article>
+
+    <article class="idea" data-mood="night">
+      <img src="image/charleston-photo-rooftop.png" alt="Rooftop bar view over downtown Charleston" loading="lazy">
+      <div class="inner">
+        <h3>Dinner with a view, then a rooftop</h3>
+        <p>For a birthday that wants to dress up, book dinner downtown and move to a rooftop for the toast. <a href="https://www.thevendue.com" target="_blank" rel="noopener">The Vendue</a> overlooks the harbor and Waterfront Park, and Élevé at the Grand Bohemian has a smaller, quieter terrace. Reserve ahead and tell the staff it is a birthday; most will bring out something with a candle in it.</p>
+        <div class="tags"><span class="tag"><span class="dot d-night"></span>Night out</span></div>
+      </div>
+    </article>
+
+    <article class="idea" data-mood="hands day">
+      <div class="inner">
+        <h3>Pour your own candle</h3>
+        <p><a href="https://www.candlefish.com" target="_blank" rel="noopener">Candlefish</a>, just off King Street on Wentworth, runs regular classes where each guest picks a fragrance from its numbered scent library and pours a soy candle. <a href="https://charlestoncandleco.com" target="_blank" rel="noopener">Charleston Candle Co.</a> offers a similar class with custom scent mixing and two candles to take home. Both make an easy party favor that the guests build themselves.</p>
+        <div class="tags"><span class="tag"><span class="dot d-hands"></span>Make something</span><span class="tag"><span class="dot d-day"></span>Daytime</span></div>
+      </div>
+    </article>
+
+    <article class="idea" data-mood="easy day">
+      <img src="image/charleston-park.png" alt="Shaded park in downtown Charleston" loading="lazy">
+      <div class="inner">
+        <h3>A styled picnic in the park</h3>
+        <p>Hampton Park and Colonial Lake both have shade, grass and room for a low table. A styled picnic with rugs, pillows, florals and a grazing board turns an afternoon in the park into a proper party, and it works for every age from a first birthday to a fortieth. Check the city's rules on group size before you set up.</p>
+        <div class="tags"><span class="tag"><span class="dot d-easy"></span>Low-key</span><span class="tag"><span class="dot d-day"></span>Daytime</span></div>
+      </div>
+    </article>
+
+    <article class="idea" data-mood="hands day">
+      <div class="inner">
+        <h3>Mix a signature perfume</h3>
+        <p>At <a href="https://charleston.tijon.com/classes" target="_blank" rel="noopener">Tijon Charleston</a>, a guide helps each person choose and layer scent oils into a fragrance of their own, and the bottle goes home with them. It suits a smaller group that likes to talk while it works, and it makes a birthday gift the guest of honor helped design.</p>
+        <div class="tags"><span class="tag"><span class="dot d-hands"></span>Make something</span><span class="tag"><span class="dot d-day"></span>Daytime</span></div>
+      </div>
+    </article>
+
+    <article class="idea house" data-mood="night">
+      <img src="image/party-neon-photo.png" alt="Neon-lit birthday party setup" loading="lazy">
+      <div class="inner">
+        <h3>A styled party at home</h3>
+        <p>Sometimes the best venue is the living room. We bring the neon sign, the balloon backdrop, the bar setup and the playlist, then take it all down when the night ends. <a href="../index.html">A Charleston Party</a> plans the concept and styles the space so the host only has to show up and celebrate.</p>
+        <div class="tags"><span class="tag"><span class="dot d-night"></span>Night out</span></div>
+      </div>
+    </article>
+
+    <article class="idea" data-mood="day easy">
+      <div class="inner">
+        <h3>Blend a bottle of wine</h3>
+        <p>The <a href="https://kesslercollection.com/bohemian-charleston/experiences/wine-blending" target="_blank" rel="noopener">wine blending class at the Grand Bohemian Hotel</a> runs on weekend afternoons. A sommelier leads the tasting, each guest builds a blend, and everyone leaves with a bottle and a custom label. Use the label for the birthday person's name and date, and the bottle doubles as a keepsake.</p>
+        <div class="tags"><span class="tag"><span class="dot d-day"></span>Daytime</span><span class="tag"><span class="dot d-easy"></span>Low-key</span></div>
+      </div>
+    </article>
+
+    <article class="idea" data-mood="night hands">
+      <img src="image/party-neon-lights.png" alt="Neon lights over a cocktail bar" loading="lazy">
+      <div class="inner">
+        <h3>Shake drinks in a speakeasy</h3>
+        <p>Sip History runs a cocktail class downtown that mixes Prohibition history with hands-on bartending. Each guest makes a drink, the group tastes a few more, and the whole thing takes about two hours, so dinner can follow. It is a better birthday opener than a bar tab because everyone has something to do.</p>
+        <div class="tags"><span class="tag"><span class="dot d-night"></span>Night out</span><span class="tag"><span class="dot d-hands"></span>Make something</span></div>
+      </div>
+    </article>
+
+    <article class="idea" data-mood="day easy">
+      <div class="inner">
+        <h3>Spend the afternoon at a vineyard</h3>
+        <p><a href="https://www.deepwatervineyard.com" target="_blank" rel="noopener">Deep Water Vineyard</a> on Wadmalaw Island is about forty minutes from downtown, with tastings, lawn space and a slow, rural pace. Pair it with a drive past the live oaks and the nearby tea plantation for a birthday that feels like a day trip without the hotel.</p>
+        <div class="tags"><span class="tag"><span class="dot d-day"></span>Daytime</span><span class="tag"><span class="dot d-easy"></span>Low-key</span></div>
+      </div>
+    </article>
+
+    <article class="idea" data-mood="night easy">
+      <img src="image/charleston-church-photo.png" alt="Historic church steeple in downtown Charleston" loading="lazy">
+      <div class="inner">
+        <h3>A ghost tour after dark</h3>
+        <p>Charleston's history tours come in every flavor, and the evening ghost walks are the most fun for a birthday group. <a href="https://www.bulldogtours.com" target="_blank" rel="noopener">Bulldog Tours</a> runs walking tours through old churchyards and alleys, and the route ends near plenty of bars for a nightcap. It is a good pick when half the group does not drink.</p>
+        <div class="tags"><span class="tag"><span class="dot d-night"></span>Night out</span><span class="tag"><span class="dot d-easy"></span>Low-key</span></div>
+      </div>
+    </article>
+
+    <article class="idea" data-mood="night">
+      <img src="image/charleston-american-theater-sign.png" alt="The American Theater sign on King Street" loading="lazy">
+      <div class="inner">
+        <h3>Catch a show</h3>
+        <p>A night at a performance gives a birthday a built-in plan. Watch the calendars at the Charleston Music Hall and the Gaillard Center, and if the date lands in late May or early June, the <a href="https://spoletousa.org" target="_blank" rel="noopener">Spoleto Festival</a> fills downtown with music, theater and dance. The historic American Theater on King Street also hosts private events if you want the marquee to yourself.</p>
+        <div class="tags"><span class="tag"><span class="dot d-night"></span>Night out</span></div>
+      </div>
+    </article>
+
+    <article class="idea" data-mood="day">
+      <img src="image/birthday-party.png" alt="Birthday party table with cake and decorations" loading="lazy">
+      <div class="inner">
+        <h3>A kids' party that runs itself</h3>
+        <p>For younger guests, a themed party at home or in a rented hall works best with a tight two-hour plan: arrival craft, one big activity, cake, favors. We set up the theme, the table and the activity stations, and we handle the breakdown at the end.</p>
+        <div class="tags"><span class="tag"><span class="dot d-day"></span>Daytime</span></div>
+      </div>
+    </article>
+
+  </div>
+  <p class="empty" id="empty">Nothing matches that mood yet. Choose Everything to see all ideas.</p>
+</div>
+
+<section class="closing">
+  <div class="container">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-7">
+        <h2>How to choose for the guest of honor</h2>
+        <p>Start with the person, not the venue. A birthday for someone who hates being the center of attention suits a hands-on class, where the activity takes the spotlight. A milestone birthday usually wants one big moment, like a toast on a rooftop or a styled dinner, with the rest of the day kept simple. Mixing the two works too: a candle class or wine blending in the afternoon, then dinner and a rooftop at night.</p>
+        <p>Book classes first, since they cap group sizes, then dinner. Add the decor last, once you know the space. If the guest list is past twenty, a private room or a styled party at home will be easier than any class.</p>
+      </div>
+      <div class="col-lg-5">
+        <img src="image/party-in-charleston-sc.png" alt="Friends celebrating at a party in Charleston, SC" class="w-100" style="aspect-ratio:4/5;object-fit:cover;border-radius:4px;" loading="lazy">
+      </div>
+    </div>
+    <div class="more-guides">
+      <a href="bachelorette-party.html">Charleston bachelorette weekend plan</a>
+      <a href="getaway-weekend.html">A Charleston getaway weekend</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="d-flex align-items-center gap-2 mb-3"><span class="brand-mark">A</span><span style="font-family:'Fraunces',serif;font-size:1.05rem;">A Charleston Party</span></div>
+    <p class="mb-1">Party planning and decor design for celebrations across Charleston, South Carolina.</p>
+    <p>&copy; <span id="year"></span> A Charleston Party. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  (function(){
+    var chips=document.querySelectorAll('.chip');
+    var ideas=document.querySelectorAll('.idea');
+    var count=document.getElementById('count');
+    var empty=document.getElementById('empty');
+    function apply(f){
+      var shown=0;
+      ideas.forEach(function(el){
+        var match=f==='all'||el.dataset.mood.split(' ').indexOf(f)>-1;
+        el.hidden=!match; if(match) shown++;
+      });
+      count.textContent=shown+(shown===1?' idea':' ideas');
+      empty.style.display=shown?'none':'block';
+    }
+    chips.forEach(function(c){
+      c.addEventListener('click',function(){
+        chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+        c.setAttribute('aria-pressed','true');
+        apply(c.dataset.filter);
+      });
+    });
+    apply('all');
+  })();
+</script>
+</body>
+</html>

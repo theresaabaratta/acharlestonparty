@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Charleston Getaway Weekend: Six Stops Within an Hour of Downtown | A Charleston Party</title>
+<meta name="description" content="Plan a Charleston, SC getaway weekend with six stops mapped by distance from downtown: King Street, Shem Creek, Folly Beach, Isle of Palms, Wadmalaw Island and Cypress Gardens.">
+<link rel="canonical" href="https://acharlestonparty.com/blogs/getaway-weekend.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;1,9..144,450&family=Work+Sans:wght@300;400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#1B2B22; --cream:#F3EDE4; --paper:#FBF8F3; --brass:#B08D3E;
+    --rose:#C98A93; --plum:#4B1E3D; --marsh:#5E7A66; --tide:#2F5D6B;
+    --line:rgba(27,43,34,0.14);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{background:var(--cream);color:var(--ink);font-family:'Work Sans',sans-serif;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:'Fraunces',serif;font-weight:450;letter-spacing:-0.01em;}
+  a{color:inherit;text-decoration-color:var(--brass);text-underline-offset:3px;}
+  a:hover{color:var(--plum);}
+  .hand{font-family:'Caveat',cursive;font-weight:700;}
+
+  .nav-wrap{background:rgba(243,237,228,0.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);}
+  .brand-mark{width:34px;height:34px;border-radius:50%;background:var(--plum);display:inline-flex;align-items:center;justify-content:center;color:var(--cream);font-family:'Fraunces',serif;font-size:1rem;flex-shrink:0;}
+  .navbar-brand{font-family:'Fraunces',serif;font-size:1.15rem;color:var(--ink)!important;display:flex;align-items:center;gap:.6rem;}
+  .nav-link{font-size:.9rem;color:var(--ink)!important;opacity:.75;padding:.4rem .9rem!important;}
+  .nav-link:hover,.nav-link[aria-current]{opacity:1;}
+
+  /* hero */
+  .hero{background:var(--tide);color:var(--cream);padding:5rem 0 0;overflow:hidden;}
+  .hero h1{color:var(--cream);font-size:clamp(2.5rem,5.5vw,4.4rem);line-height:1;font-weight:300;max-width:16ch;}
+  .hero .lede{font-size:1.08rem;line-height:1.7;max-width:34rem;color:rgba(243,237,228,.85);}
+  .hero-photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6);}
+
+  /* mileage strip */
+  .strip-wrap{margin-top:4rem;padding:2.5rem 0 3rem;border-top:1px solid rgba(243,237,228,.2);}
+  .strip-title{font-size:.95rem;opacity:.75;margin-bottom:5rem;}
+  .stop.first .name,.stop.first .mi{left:0;transform:none;}
+  .stop.last .name,.stop.last .mi{left:auto;right:0;transform:none;text-align:right;}
+  .strip{position:relative;height:4px;background:rgba(243,237,228,.35);border-radius:2px;margin:0 1rem 0 .5rem;}
+  .stop{position:absolute;top:50%;transform:translate(-50%,-50%);text-decoration:none;color:var(--cream);}
+  .stop .pin{width:16px;height:16px;border-radius:50%;background:var(--cream);border:3px solid var(--tide);box-shadow:0 0 0 2px var(--cream);display:block;margin:0 auto;transition:transform .2s;}
+  .stop:hover .pin,.stop:focus-visible .pin{transform:scale(1.35);background:var(--brass);}
+  .stop .name{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:'Fraunces',serif;font-size:1rem;}
+  .stop .mi{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.75rem;opacity:.7;}
+  .stop.up .name{bottom:26px;} .stop.up .mi{bottom:46px;}
+  .stop.down .name{top:24px;} .stop.down .mi{top:46px;}
+  .strip-foot{font-size:.78rem;opacity:.6;margin-top:5rem;}
+
+  /* intro */
+  .intro{padding:4.5rem 0 2rem;}
+  .intro p{font-size:1.05rem;line-height:1.75;max-width:44rem;}
+
+  /* postcards */
+  .cards{padding:1rem 0 3rem;}
+  .postcard{background:var(--paper);border:1px solid var(--line);border-radius:3px;display:grid;grid-template-columns:1fr 1fr;margin:0 0 3rem;box-shadow:0 24px 50px -34px rgba(27,43,34,.45);position:relative;scroll-margin-top:100px;}
+  .postcard:nth-child(even){grid-template-columns:1fr 1fr;}
+  .postcard:nth-child(even) .pc-photo{order:2;}
+  .postcard:nth-child(odd){transform:rotate(-.35deg);} .postcard:nth-child(even){transform:rotate(.35deg);}
+  .pc-photo{min-height:340px;background-size:cover;background-position:center;}
+  .pc-text{padding:2.25rem 2.25rem 2rem;position:relative;border-left:1px solid var(--line);}
+  .postcard:nth-child(even) .pc-text{border-left:0;border-right:1px solid var(--line);}
+  .stamp{position:absolute;top:1.25rem;right:1.25rem;width:78px;padding:.5rem .3rem;text-align:center;border:2px dashed var(--brass);color:var(--brass);border-radius:2px;background:var(--cream);}
+  .stamp b{display:block;font-family:'Fraunces',serif;font-size:1.4rem;line-height:1;font-weight:600;}
+  .stamp small{font-size:.66rem;line-height:1.2;display:block;margin-top:.2rem;}
+  .pc-text h2{font-size:1.9rem;margin:0 6rem .4rem 0;}
+  .pc-text .hand{font-size:1.35rem;color:var(--plum);display:block;margin-bottom:1rem;}
+  .pc-text p{line-height:1.72;font-size:.98rem;}
+  .pc-text.no-photo{grid-column:1/-1;border:0;}
+
+  .plan{background:var(--ink);color:var(--cream);padding:4.5rem 0;}
+  .plan h2{color:var(--cream);font-size:2.2rem;margin-bottom:1.5rem;}
+  .plan .day{border-top:1px solid rgba(243,237,228,.2);padding:1.5rem 0;}
+  .plan .day h3{color:var(--rose);font-size:1.3rem;}
+  .plan p{line-height:1.72;color:rgba(243,237,228,.85);max-width:44rem;margin:0;}
+  .plan a{color:var(--cream);text-decoration-color:var(--rose);}
+
+  .closing{padding:4rem 0;}
+  .closing h2{font-size:2rem;margin-bottom:1.1rem;}
+  .closing p{line-height:1.72;max-width:44rem;}
+  .more-guides{display:flex;flex-wrap:wrap;gap:1rem;margin-top:2rem;}
+  .more-guides a{flex:1 1 220px;border:1px solid var(--ink);padding:1.1rem 1.25rem;text-decoration:none;font-family:'Fraunces',serif;font-size:1.15rem;border-radius:3px;}
+  .more-guides a:hover{background:var(--ink);color:var(--cream);}
+
+  footer{background:var(--ink);color:var(--cream);padding:3rem 0 2rem;border-top:1px solid rgba(243,237,228,.1);}
+  footer .brand-mark{background:var(--brass);color:var(--ink);}
+  footer p{opacity:.6;font-size:.85rem;}
+
+  @media (max-width:767.98px){
+    .strip{height:auto;width:4px;margin:0 0 0 1.5rem;min-height:420px;}
+    .stop{left:50%!important;transform:translate(-50%,-50%);}
+    .stop:nth-child(1){top:0%;} .stop:nth-child(2){top:13%;} .stop:nth-child(3){top:37%;} .stop:nth-child(4){top:47%;} .stop:nth-child(5){top:73%;} .stop:nth-child(6){top:100%;}
+    .stop .name,.stop .mi,.stop.first .name,.stop.first .mi,.stop.last .name,.stop.last .mi{left:28px;right:auto;transform:none;text-align:left;}
+    .strip-title{margin-bottom:2rem;}
+    .stop.up .name,.stop.down .name{top:-10px;bottom:auto;}
+    .stop.up .mi,.stop.down .mi{top:12px;bottom:auto;}
+    .strip-foot{margin-top:2.5rem;}
+    .postcard,.postcard:nth-child(even),.postcard:nth-child(odd){grid-template-columns:1fr;transform:none;}
+    .postcard:nth-child(even) .pc-photo{order:0;}
+    .pc-photo{min-height:240px;}
+    .pc-text,.postcard:nth-child(even) .pc-text{border:0;border-top:1px solid var(--line);padding:1.75rem 1.4rem;}
+    .pc-text h2{margin-right:5.5rem;font-size:1.6rem;}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;}}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--brass);outline-offset:3px;}
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg nav-wrap sticky-top py-3">
+  <div class="container">
+    <a class="navbar-brand" href="../index.html"><span class="brand-mark">A</span>A Charleston Party</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+      <div class="navbar-nav">
+        <a class="nav-link" href="../index.html">Home</a>
+        <a class="nav-link" href="../about.html">About</a>
+        <a class="nav-link" href="../discover.html">Discover Charleston</a>
+        <a class="nav-link" href="bachelorette-party.html">Bachelorette</a>
+        <a class="nav-link" href="birthday-party.html">Birthday</a>
+        <a class="nav-link" href="getaway-weekend.html" aria-current="page">Getaway Weekend</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-7">
+        <h1>A Charleston getaway weekend, mapped by the mile</h1>
+        <p class="lede mt-4">Six places worth the trip, all within about thirty miles of King Street. Pick two or three, base yourself downtown, and let the drive between them be part of the weekend.</p>
+      </div>
+      <div class="col-lg-5">
+        <img class="hero-photo" src="image/girls-getaway.png" alt="Friends on a girls' getaway weekend in Charleston">
+      </div>
+    </div>
+
+    <div class="strip-wrap">
+      <p class="strip-title">Approximate road miles from downtown Charleston. Select a stop to jump to it.</p>
+      <div class="strip" role="list">
+        <a class="stop down first" role="listitem" href="#downtown" style="left:0%;"><span class="pin"></span><span class="name">Downtown</span><span class="mi">0 mi</span></a>
+        <a class="stop up" role="listitem" href="#shem-creek" style="left:13%;"><span class="pin"></span><span class="name">Shem Creek</span><span class="mi">4 mi</span></a>
+        <a class="stop down" role="listitem" href="#folly" style="left:37%;"><span class="pin"></span><span class="name">Folly Beach</span><span class="mi">11 mi</span></a>
+        <a class="stop up" role="listitem" href="#iop" style="left:47%;"><span class="pin"></span><span class="name">Isle of Palms</span><span class="mi">14 mi</span></a>
+        <a class="stop down" role="listitem" href="#wadmalaw" style="left:73%;"><span class="pin"></span><span class="name">Wadmalaw Island</span><span class="mi">22 mi</span></a>
+        <a class="stop up last" role="listitem" href="#cypress" style="left:100%;"><span class="pin"></span><span class="name">Cypress Gardens</span><span class="mi">30 mi</span></a>
+      </div>
+      <p class="strip-foot">Distances are rounded and depend on where you start downtown. Bridge traffic on weekends can add twenty minutes.</p>
+    </div>
+  </div>
+</header>
+
+<section class="intro">
+  <div class="container">
+    <p>The best Charleston weekends mix the city with the water around it. Downtown gives you the food, the shopping and the history, but the marsh, the beaches and the islands are what make the trip feel like a getaway. The postcards below run outward from King Street, closest first. Each one names what to do there, what locals recommend, and roughly how long to give it.</p>
+  </div>
+</section>
+
+<div class="container cards">
+
+  <article class="postcard" id="downtown">
+    <div class="pc-photo" style="background-image:url('image/charleston-store-front.png');" role="img" aria-label="King Street storefront in downtown Charleston"></div>
+    <div class="pc-text">
+      <div class="stamp"><b>0</b><small>miles from King St</small></div>
+      <h2>Downtown and King Street</h2>
+      <span class="hand">give it a full day</span>
+      <p>Start the morning with breakfast at <a href="https://sweetpalmcafe.com" target="_blank" rel="noopener">Sweet Palm Cafe</a> on King Street, then spend a few hours window shopping your way south. Locals point visitors toward hands-on stops: a candle-making class at <a href="https://www.candlefish.com" target="_blank" rel="noopener">Candlefish</a>, a custom perfume at <a href="https://charleston.tijon.com" target="_blank" rel="noopener">Tijon</a>, or a craft workshop at Big Gurl. In the afternoon, the <a href="https://kesslercollection.com/bohemian-charleston/experiences/wine-blending" target="_blank" rel="noopener">wine blending class at the Grand Bohemian</a> sends everyone home with a bottle and a custom label.</p>
+      <p>After dark, take a ghost or history walk with <a href="https://www.bulldogtours.com" target="_blank" rel="noopener">Bulldog Tours</a>, or book the speakeasy cocktail class near Marion Square before dinner.</p>
+    </div>
+  </article>
+
+  <article class="postcard" id="shem-creek">
+    <div class="pc-photo" style="background-image:url('image/charleston-yacht-photo-in-water.png');" role="img" aria-label="Boat on the water near Charleston"></div>
+    <div class="pc-text">
+      <div class="stamp"><b>4</b><small>miles, Mount Pleasant</small></div>
+      <h2>Shem Creek</h2>
+      <span class="hand">a morning on the water</span>
+      <p>Just over the Ravenel Bridge in Mount Pleasant, Shem Creek is where Charleston goes to be on the water. Rent a paddleboard or kayak and head out through the marsh, where dolphins are a common sighting, then come back to a dockside restaurant for lunch with your feet over the creek.</p>
+      <p>If paddling sounds like work, book a captained boat instead. Several charters leave from the creek and the harbor and will run you out to a sandbar or around the harbor for sunset.</p>
+    </div>
+  </article>
+
+  <article class="postcard" id="folly">
+    <div class="pc-photo" style="background-image:url('image/folly-beach-pier.png');" role="img" aria-label="Folly Beach fishing pier"></div>
+    <div class="pc-text">
+      <div class="stamp"><b>11</b><small>miles, James Island</small></div>
+      <h2>Folly Beach</h2>
+      <span class="hand">the laid-back beach</span>
+      <p>Folly is the beach with a town attached. Center Street has tacos, oyster bars and surf shops, and the <a href="https://ccprc.com" target="_blank" rel="noopener">Folly Beach Pier</a> stretches more than a thousand feet over the ocean for a sunset walk. Beach-chair companies will set up umbrellas and loungers before you arrive.</p>
+      <p>Give Folly an afternoon and stay through sunset. Parking fills up early on summer weekends, so a rideshare from downtown is often easier.</p>
+    </div>
+  </article>
+
+  <article class="postcard" id="iop">
+    <div class="pc-photo" style="background-image:url('image/isle-of-palms-beach-front.png');" role="img" aria-label="Isle of Palms beachfront"></div>
+    <div class="pc-text">
+      <div class="stamp"><b>14</b><small>miles, East Cooper</small></div>
+      <h2>Isle of Palms</h2>
+      <span class="hand">the resort beach</span>
+      <p>Isle of Palms has wider sand and a calmer feel than Folly. For a group, book a full beach setup. Perfect Point gets glowing reviews from visitors for its all-pink chairs and cabanas, with a Yeti cooler, towels, a speaker and sunscreen ready when you walk up. Front Beach has casual spots for lunch, and <a href="https://www.wilddunesresort.com" target="_blank" rel="noopener">Wild Dunes Resort</a> anchors the north end if you would rather stay on the island.</p>
+    </div>
+  </article>
+
+  <article class="postcard" id="wadmalaw">
+    <div class="pc-photo" style="background-image:url('image/charleston-park.png');" role="img" aria-label="Live oaks and green space outside Charleston"></div>
+    <div class="pc-text">
+      <div class="stamp"><b>22</b><small>miles, Sea Islands</small></div>
+      <h2>Wadmalaw Island</h2>
+      <span class="hand">vineyard and tea fields</span>
+      <p>Wadmalaw is farmland and live oaks, about forty minutes from downtown. <a href="https://www.deepwatervineyard.com" target="_blank" rel="noopener">Deep Water Vineyard</a> pours tastings on a quiet property that locals recommend for groups, and the <a href="https://www.charlestonteagarden.com" target="_blank" rel="noopener">Charleston Tea Garden</a> is just down the road, with trolley rides through the tea fields. Pack it into one slow afternoon.</p>
+    </div>
+  </article>
+
+  <article class="postcard" id="cypress">
+    <div class="pc-photo" style="background-image:url('image/charleston-church-photo.png');" role="img" aria-label="Historic Lowcountry architecture near Charleston"></div>
+    <div class="pc-text">
+      <div class="stamp"><b>30</b><small>miles, Moncks Corner</small></div>
+      <h2>Cypress Gardens</h2>
+      <span class="hand">canoe the black water</span>
+      <p>The farthest stop on the list is worth the drive. At <a href="https://www.cypressgardens.info" target="_blank" rel="noopener">Cypress Gardens</a> you paddle a flat-bottom boat through still black water and cypress trees, which makes some of the most striking photos of the trip. The gardens also have walking trails, a butterfly house and a small aquarium. Plan half a day including the drive.</p>
+    </div>
+  </article>
+</div>
+
+<section class="plan">
+  <div class="container">
+    <h2>A sample 48 hours</h2>
+    <div class="day">
+      <h3>Saturday</h3>
+      <p>Breakfast on King Street, a candle or perfume class mid-morning, and lunch downtown. Drive out to Folly Beach by mid-afternoon for the beach and a pier walk at sunset, then back downtown for a late dinner and a rooftop drink.</p>
+    </div>
+    <div class="day">
+      <h3>Sunday</h3>
+      <p>An early paddle on Shem Creek, brunch on the docks, and a slow drive out to Wadmalaw for a vineyard tasting. If your flight is late, finish with the 2:00 pm wine blending class downtown before heading to the airport.</p>
+    </div>
+    <div class="day">
+      <h3>A third day, if you have it</h3>
+      <p>Spend it on Isle of Palms with a full beach setup, or go inland to Cypress Gardens. In late May and early June, check the <a href="https://spoletousa.org" target="_blank" rel="noopener">Spoleto Festival</a> schedule for an evening performance.</p>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="container">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-7">
+        <h2>Where to stay and how to get around</h2>
+        <p>Base yourself downtown if the city is the main event. Everything on King Street is walkable, and rideshares to the beaches are quick outside of rush hour. A beach rental on Folly or Isle of Palms makes sense only if two of your three days are on the sand. For a hotel with character, the pink <a href="https://millshouse.com" target="_blank" rel="noopener">Mills House</a> sits in the middle of the historic district, and the Grand Bohemian puts you a block from King Street with the wine bar downstairs.</p>
+        <p>Spring and fall are the best seasons, and the busiest. Book rooms and classes early, and plan for afternoon thunderstorms if you visit in summer.</p>
+      </div>
+      <div class="col-lg-5">
+        <img src="image/folly-pier.png" alt="View along the Folly Beach pier" class="w-100" style="aspect-ratio:4/5;object-fit:cover;border-radius:4px;" loading="lazy">
+      </div>
+    </div>
+    <div class="more-guides">
+      <a href="bachelorette-party.html">Charleston bachelorette weekend plan</a>
+      <a href="birthday-party.html">Charleston birthday party ideas</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="d-flex align-items-center gap-2 mb-3"><span class="brand-mark">A</span><span style="font-family:'Fraunces',serif;font-size:1.05rem;">A Charleston Party</span></div>
+    <p class="mb-1">Party planning and decor design for celebrations across Charleston, South Carolina.</p>
+    <p>&copy; <span id="year"></span> A Charleston Party. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
